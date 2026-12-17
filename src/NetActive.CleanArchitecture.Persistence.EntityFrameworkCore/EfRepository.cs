@@ -19,7 +19,7 @@
         private readonly DbSet<TEntity> _objectSet;
 
         /// <summary>
-        /// Constructor used to create a new instance of <see cref="EfRepository{TEntity,TKey}"/>.
+        /// Constructor used to create a new instance of <see cref="EfRepository{TEntity,TKey,TDbContext}"/>.
         /// </summary>
         /// <param name="context"><see cref="DbContext"/> to use.</param>
         public EfRepository(TDbContext context)

@@ -43,7 +43,7 @@ To top it off it can also generate SQL scripts for initial database generation, 
 See [\ExampleDataModel.sql](Example.Persistence/ExampleDataModel.sql) for a SQL script generate with Entity Developer that creates the database schema used by the examples.
 
 Entity Developer is free to use for models with up to 10 entities, so give it a try!
-Other approaches for creating database models are valid too, as long as they result in a [DbContext](https://docs.microsoft.com/en-us/dotnet/api/system.data.entity.dbcontext?view=entity-framework-6.2.0) usable with [Entity Framework Core 6](https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/).
+Other approaches for creating database models are valid too, as long as they result in a [DbContext](https://docs.microsoft.com/en-us/dotnet/api/system.data.entity.dbcontext?view=entity-framework-6.2.0) usable with [Entity Framework Core 10](https://www.nuget.org/packages/Microsoft.EntityFrameworkCore/).
 
 Happy coding!
 

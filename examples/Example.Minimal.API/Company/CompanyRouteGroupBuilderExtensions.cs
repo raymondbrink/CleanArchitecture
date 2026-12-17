@@ -8,21 +8,13 @@
         {
             // Get one page of matching companies.
             group.MapGet("/", GetPagedCompanies())
-                .WithOpenApi(o =>
-                {
-                    o.Summary = "Gets a paged list of companies matching the given parameters.";
-                    o.Description = "Returns one page of matching companies.";
-                    return o;
-                });
+                .WithSummary("Gets a paged list of companies matching the given parameters.")
+                .WithDescription("Returns one page of matching companies.");
 
             // Get a company by its Id.
             group.MapGet("/{id}", GetCompany())
-                .WithOpenApi(o =>
-                {
-                    o.Summary = "Gets the specified company.";
-                    o.Description = "Returns the company with the specified Id.";
-                    return o;
-                });
+                .WithSummary("Gets the specified company.")
+                .WithDescription("Returns the company with the specified Id.");
 
             return group;
         }

@@ -32,7 +32,7 @@ builder.Services
         useLazyLoadingProxies: false, 
         options =>
         {
-            options.RegisterEfRepository<FeatureName, KeyType>();
+            options.RegisterRepository<FeatureName, KeyType>();
         })
     .AddApplicationFeatureNameDependencies();
 
