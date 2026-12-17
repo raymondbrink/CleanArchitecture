@@ -7,6 +7,9 @@
     /// <summary>
     /// Base for a lazy loading mapper adding a generic AutoMapper profile.
     /// </summary>
+    /// <remarks>
+    /// Uses the license key and logger factory from <see cref="BaseMapperSettings"/>.
+    /// </remarks>
     /// <typeparam name="TProfile"></typeparam>
     public abstract class BaseMapper<TProfile> where TProfile : Profile, new()
     {
@@ -21,8 +24,9 @@
         {
             var config = new MapperConfiguration(cfg =>
             {
+                cfg.LicenseKey = BaseMapperSettings.LicenseKey;
                 cfg.AddProfile<TProfile>();
-            });
+            }, BaseMapperSettings.LoggerFactory);
 
             config.AssertConfigurationIsValid();
             config.CompileMappings();

@@ -7,7 +7,7 @@
     {
         public KeyType Id { get; set; }
 
-        public string Name { get; set; }
+        public required string Name { get; set; }
 
         // TODO: Add more properties here.
     }

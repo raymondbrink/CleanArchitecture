@@ -2,11 +2,11 @@
     <PropertyGroup>
 		<Authors>R. Brink</Authors>
 		<Company>Net@ctive</Company>
-		<Copyright>Copyright Net@ctive 2024</Copyright>
+		<Copyright>Copyright Net@ctive 2026</Copyright>
 		<PublishRepositoryUrl>true</PublishRepositoryUrl>
 
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
-		<PackageReadmeFile>readme.md</PackageReadmeFile>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
 		
 		<PackageProjectUrl></PackageProjectUrl>
         <PackageLicenseUrl></PackageLicenseUrl>
