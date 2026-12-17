@@ -8,21 +8,13 @@
         {
             // Get list of matching FeatureName.
             group.MapGet("/", GetFeatureNameList())
-                .WithOpenApi(o =>
-                {
-                    o.Summary = "Gets a list of FeatureName matching the given parameters.";
-                    o.Description = "Returns all matching FeatureName.";
-                    return o;
-                });
+                .WithSummary("Gets a list of FeatureName matching the given parameters.")
+                .WithDescription("Returns all matching FeatureName.");
 
             // Get a FeatureName by its Id.
             group.MapGet("/{id}", GetFeatureName())
-                .WithOpenApi(o =>
-                {
-                    o.Summary = "Gets the specified FeatureName.";
-                    o.Description = "Returns the FeatureName with the specified Id.";
-                    return o;
-                });
+                .WithSummary("Gets the specified FeatureName.")
+                .WithDescription("Returns the FeatureName with the specified Id.");
 
             return group;
         }

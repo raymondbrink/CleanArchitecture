@@ -29,12 +29,12 @@
 
         public new FeatureNameSortBy? SortBy { get; }
 
-        public bool? SortDescending { get; }
+        public new bool? SortDescending { get; }
 
         public new FeatureNameSortBy? ThenBy { get; }
 
-        public bool? ThenDescending { get; }
+        public new bool? ThenDescending { get; }
 
-        public string NameContains { get; }
+        public string? NameContains { get; }
     }
 }

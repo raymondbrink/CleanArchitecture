@@ -37,6 +37,6 @@
         public bool? ThenDescending { get; }
 #pragma warning restore CS0108 // Member hides inherited member; missing new keyword
 
-        public string NameContains { get; }
+        public string? NameContains { get; }
     }
 }

@@ -98,7 +98,16 @@ I started creating these libraries around the idea of Clean Architecture a few y
 The open source community has given me so much over the past decade, I decided it was time to give something back.
 Since I find them very practicle and I recently ported them to .NET 6 and Entity Framework Core 6,
 I felt it was the right time to share these Clean Architecture libraries with the rest of the world.
-There're now fully compatible with .NET 8 and Entity Framework Core 8.
+There're now fully compatible with .NET 10 and Entity Framework Core 10.
+AutoMapper requires a license for production use. Configure the key before any `BaseMapper<TProfile>.Instance` is accessed (for example, in `Program.cs` before registering application dependencies):
+
+```csharp
+using NetActive.CleanArchitecture.Application.Mapping;
+
+BaseMapperSettings.LicenseKey = builder.Configuration["AutoMapper:LicenseKey"];
+```
+
+Store the key in user secrets or an environment variable such as `AutoMapper__LicenseKey`; do not commit it to source control. `BaseMapperSettings.LoggerFactory` can be set before mapper initialization when AutoMapper diagnostics should use application logging.
 
 Focus is on simplifying implementation of and support for these Clean Architecture patterns and practices in new .NET projects. 
 These libraries have already been under active development for a few years and applied in real life production applications many times.
